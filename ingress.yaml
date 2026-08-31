@@ -16,7 +16,7 @@ spec:
             PathType: Prefix
 
             backend:
-              sevice:
+              service:
                 name: aks-app-backend
                 port:
                   number: 8000
